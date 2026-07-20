@@ -33,3 +33,32 @@ Fture updates will include
 
 ### version control 
 -git and github
+
+
+
+
+
+
+Login/Register
+        │
+        ▼
+Dashboard
+        │
+        ├── My Courses
+        ├── Recent Notes
+        ├── Continue Learning
+        └── Progress
+        │
+        ▼
+Open Learning Session
+        │
+        ├── Video Player
+        ├── Timestamp Button
+        ├── Live Notes Panel
+        └── AI Assistant (Later)
+        │
+        ▼
+Save Notes
+        │
+        ▼
+Search / Review / Export
